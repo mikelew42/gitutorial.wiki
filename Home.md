@@ -1,47 +1,12 @@
 # Gitutorial = Git-powered Tutorials
 
-You might have seen [this](https://docs.angularjs.org/tutorial/step_00) before:  `git checkout step-2`. 
+You might have seen something like this before:  `git checkout step-2` ([example](https://docs.angularjs.org/tutorial/step_00))
 
-Let's create an ecosystem for creating, viewing, and sharing these tutorials.  Here's a proof of concept:
+If not, the general concept is that a user can checkout another git branch in order to advance their repo to the next step in a guided tutorial.
 
-####Step 1
+## What I'd like to do 
 
-HTML is just text.
+Let's create an ecosystem for creating, viewing, and sharing these tutorials.  
 
-```html
-This is html.
-```
+We need an authoring system for creating, a user interface for viewing, and a marketplace for sharing:
 
-*User clicks a NEXT button*
-
-####Step 2
-
-You can add a `<p>` tag:
-
-```html
-<p>This is html.</p>
-```
-
-*User clicks a NEXT button*
-
-####Step 3
-
-You can add attributes:
-
-```html
-<p style="color: red;">This is html.</p>
-```
-
-*User clicks a NEXT button*
-
-####Step 4
-
-You can nest tags:
-
-```html
-<div>
-    <p style="color: red;">This is html.</p>
-</div>
-```
-
-*User clicks a NEXT button*
